@@ -1,0 +1,1 @@
+![Mid Game](https://raw.githubusercontent.com/aeroids/resource/master/MID%20GAME.png)
