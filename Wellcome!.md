@@ -1,0 +1,1 @@
+Welcome to my guide for Eremidia: An Empty Tome - Chessmaster's Challenge. This guide intended to help player who can't beat this game because it's difficulty. Also, there is a contest held 
