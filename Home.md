@@ -1,4 +1,4 @@
-![Wellcome](https://github.com/aeroids/resource/blob/master/2019-11-12%2020h22m11s%20802.png?raw=true)
+
 
 Welcome to my guide for Eremidia: An Empty Tome - Chessmaster's Challenge. This guide intended to help player who can't beat this game because it's difficulty. Also, there is a contest held on [Crescent Sun](https://discord.gg/u2EU9BT) Discord Server.
 
