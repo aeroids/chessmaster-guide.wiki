@@ -1,3 +1,5 @@
+![Getting Started](https://raw.githubusercontent.com/aeroids/resource/master/GETTING%20STARTED.png)
+
 I divide this guide into 4 section : Early Game, Mid Game, Late Game, and Final Battle.
 
 ### Early Game
@@ -14,4 +16,4 @@ There's 2 option in this phase. You can obtain Master Staff and some gear by fig
 
 ----------
 
-If you are ready, then let's proceed to Early Game section
+If you are ready, then let's proceed to Early Game section.
