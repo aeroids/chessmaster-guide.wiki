@@ -6,10 +6,21 @@ Welcome to my guide for Eremidia: An Empty Tome - Chessmaster's Challenge. This 
 
 ### Table of Content
 * [Getting Started](https://github.com/aeroids/chessmaster-guide/wiki/1.0-Getting-Started)
-* [Early Game](https://github.com/aeroids/chessmaster-guide/wiki/1.1-Early-Game)
-* [Mid Game](https://github.com/aeroids/chessmaster-guide/wiki/1.2-Mid-Game)
-* [Late Game](https://github.com/aeroids/chessmaster-guide/wiki/1.3-Late-Game)
-* [Final Battle](https://github.com/aeroids/chessmaster-guide/wiki/1.4-Final-Battle)
+* Early Game
+  * First Run
+  * Second Run
+  * Third Run
+* Mid Game
+  * First Run
+  * Second Run
+  * Third Run
+* Late Game
+  * First Run
+  * Second Run
+  * Third Run
+* Final Battle
+  * Obtaining Master Staff
+  * Final Battle with Chessmaster
 
 
 ***
