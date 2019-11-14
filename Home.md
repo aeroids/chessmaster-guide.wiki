@@ -4,6 +4,8 @@ Welcome to my guide for Eremidia: An Empty Tome - Chessmaster's Challenge. This 
 
 **Disclaimer**. This guide does not cover every aspect from the game. I'll add some detail in the future, but for now this guide only contain a tutorial on how to beat the game.
 
+The strategy that used in this guide mainly focused on disabling enemy movement. Not because it is the easiest way, but because it can be applied from the beginning if the game (and i rarely chance my companion, so.. yeah).
+
 ### Table of Content
 * [Getting Started](https://github.com/aeroids/chessmaster-guide/wiki/1.0-Getting-Started)
 * Early Game
