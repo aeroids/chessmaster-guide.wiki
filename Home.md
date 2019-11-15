@@ -4,28 +4,24 @@ Welcome to my guide for [Eremidia: An Empty Tome - Chessmaster's Challenge](http
 
 **Disclaimer**. This guide does not cover every aspect from the game. I'll add some detail in the future, but for now this guide only contain a tutorial on how to beat the game.
 
-The strategy that used in this guide mainly focused on disabling enemy movement. Not because it is the easiest way, but because it can be applied from the beginning of the game (and i rarely change my companion, so.. yeah).
-
 ### Table of Content
 * [Getting Started](https://github.com/aeroids/chessmaster-guide/wiki/1.0-Getting-Started)
 * Early Game
-  * First Run
-  * Second Run
-  * Third Run
+  * Easy Path (First Run)
+  * Easy Path (Second Run)
+  * Easy Path (Third Run)
 * Mid Game
-  * First Run
-  * Second Run
-  * Third Run
+  * Medium Path (First Run)
+  * Medium Path (Second Run)
+  * Medium Path (Third Run)
 * Late Game
-  * First Run
-  * Second Run
-  * Third Run
+  * Hard Path (First Run)
+  * Hard Path (Second Run)
+  * Hard Path (Third Run)
 * Final Battle
   * Obtaining Master Staff
   * Final Battle with Chessmaster
 
-
 ***
-
 
 If you have any questions or suggestions please contact me on Discord Server. Add me FeaRL#3901
