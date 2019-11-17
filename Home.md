@@ -8,7 +8,7 @@ Welcome to my guide for [Eremidia: An Empty Tome - Chessmaster's Challenge](http
 * [Getting Started](https://github.com/aeroids/chessmaster-guide/wiki/1.0-Getting-Started)
 * [Early Game](https://github.com/aeroids/chessmaster-guide/wiki/2.0-Early-Game)
   * [Easy Path (First Run)](https://github.com/aeroids/chessmaster-guide/wiki/2.1-Easy-Path-(First-Run))
-  * Easy Path (Second Run)
+  * [Easy Path (Second Run)](https://github.com/aeroids/chessmaster-guide/wiki/2.2-Easy-Path-(Second-Run))
   * Easy Path (Third Run)
 * Mid Game
   * Medium Path (First Run)
