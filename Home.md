@@ -18,7 +18,8 @@ Welcome to my guide for [Eremidia: An Empty Tome - Chessmaster's Challenge](http
   * Hard Path (First Run)
   * Hard Path (Second Run)
   * Hard Path (Third Run)
-* Final Battle
+* End Game
+  * Unlock all Character
   * Obtaining Master Staff
   * Final Battle with Chessmaster
 
